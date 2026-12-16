@@ -1,0 +1,14 @@
+{
+  "name": "missionmischief-entertainment",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-entertainment.js",
+    "supplement": "node scripts/supplement-venues.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-athena": "^3.0.0",
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.3.2"
+  }
+}
