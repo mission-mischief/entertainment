@@ -6,7 +6,7 @@ Covers movie theaters, bowling alleys, and entertainment centers across the US.
 
 **Live data:** https://mission-mischief.github.io/entertainment/data/entertainment.json
 
-**Records:** <!-- RECORD_COUNT_START -->3116<!-- RECORD_COUNT_END -->
+**Records:** <!-- RECORD_COUNT_START -->3122<!-- RECORD_COUNT_END -->
 
 ---
 
